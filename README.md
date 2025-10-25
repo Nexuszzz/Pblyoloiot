@@ -1,15 +1,4 @@
-# Fire Detection using YOLOv10
-
-Real-time fire detection system using YOLOv10 model with support for both webcam and ESP32-CAM input.
-
-## Features
-
-- Real-time fire detection
-- Support for both webcam and ESP32-CAM
-- Dynamic switching between camera sources
-- Enhanced fire visibility processing
-- Configurable detection parameters
-- Visual feedback with confidence levels
+# Deteksi Api-Api YOLOv10
 
 ## Requirements
 
@@ -19,7 +8,7 @@ ultralytics
 numpy
 ```
 
-## Installation
+## Malas mengingat
 
 1. Clone this repository:
 ```bash
@@ -47,8 +36,7 @@ python main.py
 - 'q' - Quit
 
 ## Configuration
-
-You can adjust detection parameters in `main.py`:
+Parameter diajust di `main.py`:
 
 ```python
 CONF_THRESHOLD = 0.25      # Detection confidence threshold
